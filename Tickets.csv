@@ -1,0 +1,11 @@
+RUT Paciente,#Solicitudes,Estado,Unidad,Fecha Presentacion,Tratante,ECOG,Respuesta,Participantes
+15678901-2,5,Pendiente,Oncología Mamaria,12/02/2023,Dr. Gonzalo Díaz,1,Continuar con exámenes complementarios,"Dra. Andrea Morales,Dr. Luis Herrera"
+72456789-0,3,Pendiente,Oncología Pulmonar,21/12/2021,Dra. Marcela Contreras,2,Iniciar tratamiento con quimioterapia,"Dr. Juan Pérez,Dra. Patricia González"
+17987654-3,1,Completado,Oncología Digestiva,20/06/2023,Dr. Rodrigo Espinoza,0,Se programan exámenes adicionales,"Dr. Mario Salinas,Dra. Carmen Díaz"
+72456780-5,1,Completado,Urología Oncológica,16/08/2023,Dr. Francisco Pino,1,Seguimiento post cirugía,"Dra. Paula Muñoz,Dr. Ricardo López"
+16789012-3,1,Pendiente,Oncología Ginecológica,04/07/2022,Dra. Isabel Fuentes,1,Esperar resultados de biopsia,"Dra. Laura Castro,Dr. Hugo Miranda"
+14567890-9,1,Pendiente,Oncología Renal,11/10/2023,Dr. Roberto Flores,2,Cirugía programada para el próximo mes,"Dr. Alberto Cortés,Dra. Silvia Ramos"
+17789012-4,1,Pendiente,Oncología Ginecológica,13/01/2024,Dra. Claudia Pérez,1,"Confirmación de diagnóstico, iniciar tratamiento","Dra. Teresa Nuñez,Dr. Felipe Vargas"
+67890123-7,3,Completado,Oncología Digestiva,23/04/2024,Dr. Eduardo Paredes,2,Continuar con quimioterapia,"Dr. Marco Castillo,Dra. Alejandra Ríos"
+18901234-5,1,Completado,Oncología Mamaria,16/10/2024,Dra. Catalina Silva,0,"Paciencia en buen estado, seguimiento cada 6 meses","Dr. Arturo Núñez,Dra. Fernanda Soto"
+14567890-2,1,Pendiente,Oncología Digestiva,13/11/2022,Dr. Hugo Carrasco,1,Realizar más estudios para confirmar el diagnóstico,"Dr. Antonio Gálvez,Dra. Lucía Baeza"

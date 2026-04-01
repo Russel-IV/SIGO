@@ -1,0 +1,77 @@
+/* Cards */
+.card-title {
+  color: #FFFFFF;
+  text-align: justify;
+  font-weight: bold;
+  font-size: x-large;
+}
+.card-body {
+  color: #FFFFFF;
+  text-align: justify;
+}
+
+.card-shape {
+  height: 100%;
+  border-radius: 15px !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+.card-shape:hover {
+  transform: scale(1.05);
+}
+.card-shape:hover .card-icon {
+  opacity: 1;
+  transition: opacity 0.2s;
+}
+
+.card-content {
+  position: relative;
+  display: flex;
+  flex-direction: column; /* Asegura que el texto y el ícono estén en columna */
+  min-height: 100px;
+}
+
+.card-text {
+  position: relative;
+  z-index: 2; /* Coloca el texto sobre el ícono */
+  text-align: justify;
+}
+
+.card-icon {
+  color: #FFFFFF;
+  position: absolute;
+  top: 40%; /* Centrado vertical */
+  right: 0%; /* Ajusta este valor según el espacio que necesites desde el borde derecho */
+  transform: translate(0, -50%); /* Ajuste vertical para centrar el ícono */
+  z-index: 1;
+  opacity: 0.3; /* Efecto de fondo */
+  transition: opacity 0.2s;
+}
+
+/* Coloreos  */
+.card-verde {
+  background-color: #2AC5B3 !important;
+}
+.card-morado{
+  background-color: #8774A3 !important
+}
+.card-naranjo {
+  background-color: #FFA84C !important
+}
+.card-azul {
+  background-color: #3484D9 !important
+}
+.card-rojo {
+  background-color: #FF5E57 !important
+}
+.card-negro {
+  background-color: #0D1B2A !important
+}
+
+/* Invitado */
+.inicio-invitado{
+  height: 230px;
+  border-radius: 15px !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}

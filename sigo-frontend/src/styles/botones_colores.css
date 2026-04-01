@@ -1,0 +1,214 @@
+/* Blanco (Sitema) */
+.btn-sist-blanco,
+.btn-sist-blanco:disabled {
+    color: #3484D9 !important;
+    background-color: #FFFFFF !important;
+    border-color: #FFFFFF !important;
+}
+.btn-sist-blanco:hover,
+.btn-sist-blanco:focus,
+.btn-sist-blanco:active {
+    color: #FFFFFF !important;
+    background-color: #3484D9 !important;
+    border-color: #3484D9 !important;
+}
+
+/* Rojo (Sistema) */
+.btn-sist-rojo,
+.btn-sist-rojo:disabled {
+    color: #FF5E57 !important;
+    background-color: #FFFFFF !important;
+    border-color: #FFFFFF !important;
+}
+.btn-sist-rojo:hover,
+.btn-sist-rojo:focus,
+.btn-sist-rojo:active {
+    color: #FFFFFF !important;
+    background-color: #FF5E57 !important;
+    border-color: #FF5E57 !important;
+}
+
+/* Azul */
+.btn-azul,
+.btn-azul:disabled {
+    color: #FFFFFF !important;
+    background-color: #3484D9 !important;
+    border-color: #3484D9 !important;
+}
+.btn-azul:hover,
+.btn-azul:focus,
+.btn-azul:active {
+    color: #3484D9 !important;
+    background-color: #FFFFFF !important;
+    border-color: #FFFFFF !important;
+}
+
+.tgl-azul,
+.tgl-azul:disabled {
+    color: #3484D9 !important;
+    background-color: #FFFFFF !important;
+}
+.tgl-azul.active,
+.tgl-azul:hover,
+.tgl-azul:focus {
+    color: #FFFFFF !important;
+    background-color: #3484D9 !important;
+}
+
+/* Verde */
+.btn-verde,
+.btn-verde:disabled {
+    color: #FFFFFF !important;
+    background-color: #2AC5B3 !important;
+    border-color: #2AC5B3 !important;
+}
+.btn-verde:hover,
+.btn-verde:focus,
+.btn-verde:active {
+    color: #2AC5B3 !important;
+    background-color: #FFFFFF !important;
+    border-color: #FFFFFF !important;
+}
+
+.tgl-verde,
+.tgl-verde:disabled {
+    color: #2AC5B3 !important;
+    background-color: #FFFFFF !important;
+}
+.tgl-verde.active,
+.tgl-verde:hover,
+.tgl-verde:focus {
+    color: #FFFFFF !important;
+    background-color: #2AC5B3 !important;
+}
+
+/* Naranjo */
+.btn-naranjo,
+.btn-naranjo:disabled {
+    color: #FFFFFF !important;
+    background-color: #FFA84C !important;
+    border-color: #FFA84C !important;
+}
+.btn-naranjo:hover,
+.btn-naranjo:focus,
+.btn-naranjo:active {
+    color: #FFA84C !important;
+    background-color: #FFFFFF !important;
+    border-color: #FFFFFF !important;
+}
+
+.tgl-naranjo,
+.tgl-naranjo:disabled {
+    color: #FFA84C !important;
+    background-color: #FFFFFF !important;
+}
+.tgl-naranjo.active,
+.tgl-naranjo:hover,
+.tgl-naranjo:focus {
+    color: #FFFFFF !important;
+    background-color: #FFA84C !important;
+}
+
+.tgl-celeste,
+.tgl-celeste:disabled {
+    color: #2AC4B3 !important;
+    background-color: #FFFFFF !important;
+}
+.tgl-celeste.active,
+.tgl-celeste:hover,
+.tgl-celeste:focus {
+    color: #FFFFFF !important;
+    background-color: #2AC4B3 !important;
+}
+/* Rojo */
+.btn-rojo,
+.btn-rojo:disabled {
+    color: #FFFFFF !important;
+    background-color: #FF5E57 !important;
+    border-color: #FF5E57 !important;
+}
+.btn-rojo:hover,
+.btn-rojo:focus,
+.btn-rojo:active {
+    color: #FF5E57 !important;
+    background-color: #FFFFFF !important;
+    border-color: #FFFFFF !important;
+}
+
+.tgl-rojo,
+.tgl-rojo:disabled {
+    color: #FF5E57 !important;
+    background-color: #FFFFFF !important;
+}
+.tgl-rojo.active,
+.tgl-rojo:hover,
+.tgl-rojo:focus {
+    color: #FFFFFF !important;
+    background-color: #FF5E57 !important;
+}
+
+/* Morado */
+.tgl-morado,
+.tgl-morado:disabled {
+    color: #8774A3 !important;
+    background-color: #FFFFFF !important;
+}
+.tgl-morado.active,
+.tgl-morado:hover,
+.tgl-morado:focus {
+    color: #FFFFFF !important;
+    background-color: #8774A3 !important;
+}
+/* Negro */
+.btn-negro,
+.btn-negro:disabled {
+    color: #FFFFFF !important;
+    background-color: #0D1B2A !important;
+    border-color: #0D1B2A !important;
+}
+.btn-negro:hover,
+.btn-negro:focus,
+.btn-negro:active {
+    color: #0D1B2A !important;
+    background-color: #FFFFFF !important;
+    border-color: #FFFFFF !important;
+}
+
+.tgl-negro,
+.tgl-negro:disabled {
+    color: #0D1B2A !important;
+    background-color: #FFFFFF !important;
+}
+.tgl-negro.active,
+.tgl-negro:hover,
+.tgl-negro:focus {
+    color: #FFFFFF !important;
+    background-color: #0D1B2A !important;
+}
+
+/* Morado */
+.btn-morado,
+.btn-morado:disabled {
+    color: #FFFFFF !important;
+    background-color: #8774A3 !important;
+    border-color: #8774A3 !important;
+}
+.btn-morado:hover,
+.btn-morado:focus,
+.btn-morado:active {
+    color: #8774A3 !important;
+    background-color: #FFFFFF !important;
+    border-color: #FFFFFF !important;
+}
+
+.tgl-morado,
+.tgl-morado:disabled {
+    color: #8774A3 !important;
+    background-color: #FFFFFF !important;
+}
+.tgl-morado.active,
+.tgl-morado:hover,
+.tgl-morado:focus {
+    color: #FFFFFF !important;
+    background-color: #8774A3 !important;
+}

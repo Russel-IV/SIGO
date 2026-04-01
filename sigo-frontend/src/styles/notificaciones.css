@@ -1,0 +1,14 @@
+/* Especifica el contenedor de las notificaciones */
+.Toastify__toast-container {
+    margin-top: 30px;
+    --toastify-color-success: #2AC5B3;
+    --toastify-color-error: #FF5E57;
+    --toastify-color-warning: #FFA84C;
+    --toastify-color-info: #3484D9;
+    
+    /* Color de la barra de progreso */
+    --toastify-color-progress-success: #2AC5B3;
+    --toastify-color-progress-error: #FF5E57;
+    --toastify-color-progress-warning: #FFA84C;
+    --toastify-color-progress-info: #3484D9;
+}

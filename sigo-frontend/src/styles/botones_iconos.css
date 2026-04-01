@@ -1,0 +1,27 @@
+.icon-disabled {
+    opacity: 0.65;
+}
+
+.icon-azul,
+.icon-azul:disabled {
+    color: #3484D9;
+    transition: color 0.15s ease;
+}
+.icon-azul:hover,
+.icon-azul:active {
+    cursor: pointer;
+    color: #FFFFFF;
+    transition: color 0.15s ease;
+}
+
+.icon-rojo,
+.icon-rojo:disabled {
+    color: #FF5E57;
+    transition: color 0.15s ease;
+}
+.icon-rojo:hover,
+.icon-rojo:active {
+    cursor: pointer;
+    color: #FFFFFF;
+    transition: color 0.15s ease;
+}

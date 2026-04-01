@@ -1,0 +1,83 @@
+/* Containers */
+.contenedor-flotantes-der {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor-flotantes-izq {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1050;
+}
+
+/* Botón central grande */
+.btn-central {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Botones orbitales pequeños */
+.btn-orbital {
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transform: scale(0);
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.3s ease, opacity 0.3s ease;
+}
+
+.btn-flotante {
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Posición botones orbitales */
+.btn-1 {
+    top: -60px;
+}
+.btn-2 {
+    top: -120px;
+}
+.btn-3 {
+    top: -180px;
+}
+.btn-4 {
+    top: -240px;
+}
+.btn-5 {
+    top: -300px;
+}
+
+/* Cuando se abre el menú */
+.open {
+    opacity: 1;
+    transform: scale(1);
+}

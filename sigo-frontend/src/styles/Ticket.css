@@ -1,0 +1,53 @@
+/* src/Components/Ticket.css */
+.ticket {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .ticket:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  }
+  
+  .ticket h3 {
+    margin-top: 0;
+    font-size: 1.5em;
+    color: #333;
+  }
+  
+  .ticket p {
+    margin: 8px 0;
+    color: #555;
+  }
+  
+  .ticket p strong {
+    color: #000;
+  }
+  
+  .ticket .status-open {
+    color: #ff6347; /* Rojo tomate */
+  }
+  
+  .ticket .status-in-progress {
+    color: #ffa500; /* Naranja */
+  }
+  
+  .ticket .status-closed {
+    color: #32cd32; /* Verde lima */
+  }
+  
+
+.ticket-link {
+    text-decoration: none;
+    color: inherit;
+  }
+  .ticket-link:hover .ticket {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  }
+  

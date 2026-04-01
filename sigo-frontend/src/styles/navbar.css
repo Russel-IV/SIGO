@@ -1,0 +1,38 @@
+/* Links */
+.navbar-nav .nav-link {
+    font-weight: bold;
+    color: #FFFFFF;
+    transition: color 0.3s ease-in-out;
+}
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:active {
+    text-decoration: underline;
+}
+
+/* Dropdown */
+.nav-dropdown-item:hover {
+    text-decoration: underline;
+}
+.nav-dropdown-item:active {
+    background-color: #3484D9 !important;
+}
+
+/* Colores */
+.navbar-azul {
+    background: linear-gradient(to right, #3484D9, #3484D9);
+}
+.navbar-verde {
+    background: linear-gradient(to right, #3484D9, #2AC5B3);
+}
+.navbar-naranjo {
+    background: linear-gradient(to right, #3484D9, #FFA84C);
+}
+.navbar-rojo {
+    background: linear-gradient(to right, #3484D9, #FF5E57);
+}
+.navbar-negro {
+    background: linear-gradient(to right, #3484D9, #0D1B2A);
+}
+.navbar-morado {
+    background: linear-gradient(to right, #3484D9, #8774A3);
+}

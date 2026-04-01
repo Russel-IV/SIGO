@@ -1,0 +1,22 @@
+.spinner {
+    font-size: 18px;
+    color: #fff; /* Cambia el color según tu diseño */
+  }
+  
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+  
+.modal-custom {
+    margin-top: -1000px; /* Ajusta este valor según tus necesidades */
+}
+
+.modal-container {
+    display: flex;
+    justify-content: center; /* Centra el modal horizontalmente */
+    align-items: flex-start; /* Alinea el modal al principio verticalmente */
+    min-height: calc(100vh - 300px); /* Ajusta el alto para dejar espacio para la barra de navegación */
+    position: relative; /* Establece un contexto de posicionamiento */
+    top: 60px; /* Mueve el modal hacia abajo desde la parte superior */
+}

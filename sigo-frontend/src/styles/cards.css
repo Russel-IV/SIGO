@@ -1,0 +1,44 @@
+.notification-card {
+  background: #4a90e2;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  opacity: 0;
+  transform: scale(0.95);
+  animation: fadeInUp 0.5s forwards ease-in-out;
+}
+
+.notification-card:hover {
+  transform: scale(1.05) !important;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.notification-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.notification-title {
+  font-size: 1.2em;
+  margin: 10px 0;
+}
+
+.notification-date, .notification-description {
+  font-size: 0.9em;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

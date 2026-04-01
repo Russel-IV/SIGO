@@ -1,0 +1,39 @@
+.btn-textual {
+    font-weight: bold !important;
+}
+
+/* Variantes de color para los iconos */
+.icon-color-azul {
+    color: #3484D9;
+}
+.icon-color-rojo {
+    color: #FF5E57;
+}
+.icon-color-negro {
+    color: #0D1B2A;
+}
+.icon-color-verde {
+    color: #2AC5B3;
+}
+.icon-color-naranjo {
+    color: #FFA84C;
+}
+.icon-color-morado {
+    color: #8774A3;
+}
+
+/* Estilo para cuando el botón está seleccionado */
+.button-group-button.selected-content {
+    color: white; /* Cambia el texto a blanco */
+}
+
+/* Cambia el color de los íconos a blanco cuando están dentro de un botón seleccionado */
+.button-group-button.selected-content .icon-color-azul,
+.button-group-button.selected-content .icon-color-rojo,
+.button-group-button.selected-content .icon-color-negro,
+.button-group-button.selected-content .icon-color-verde,
+.button-group-button.selected-content .icon-color-naranjo,
+.button-group-button.selected-content .icon-color-morado {
+    color: white; /* Cambia el color del icono a blanco */
+}
+

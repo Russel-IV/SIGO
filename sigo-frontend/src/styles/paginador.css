@@ -1,0 +1,59 @@
+/* Azul */
+.paginador-azul .page-link {
+    color: #3484D9; /* Cambia el color del texto */
+}
+.paginador-azul .page-item.active .page-link {
+    color: #FFFFFF;
+    background-color: #3484D9; /* Cambia el color de fondo del ítem activo */
+    border-color: #3484D9; /* Cambia el color del borde */
+}
+
+/* Verde */
+.paginador-verde .page-link {
+    color: #2AC5B3; /* Cambia el color del texto */
+}
+.paginador-verde .page-item.active .page-link {
+    color: #FFFFFF;
+    background-color: #2AC5B3; /* Cambia el color de fondo del ítem activo */
+    border-color: #2AC5B3; /* Cambia el color del borde */
+}
+
+/* Naranjo */
+.paginador-naranjo .page-link {
+    color: #FFA84C; /* Cambia el color del texto */
+}
+.paginador-naranjo .page-item.active .page-link {
+    color: #FFFFFF;
+    background-color: #FFA84C; /* Cambia el color de fondo del ítem activo */
+    border-color: #FFA84C; /* Cambia el color del borde */
+}
+
+/* Rojo */
+.paginador-rojo .page-link {
+    color: #FF5E57; /* Cambia el color del texto */
+}
+.paginador-rojo .page-item.active .page-link {
+    color: #FFFFFF;
+    background-color: #FF5E57; /* Cambia el color de fondo del ítem activo */
+    border-color: #FF5E57; /* Cambia el color del borde */
+}
+
+/* Negro */
+.paginador-negro .page-link {
+    color: #0D1B2A; /* Cambia el color del texto */
+}
+.paginador-negro .page-item.active .page-link {
+    color: #FFFFFF;
+    background-color: #0D1B2A; /* Cambia el color de fondo del ítem activo */
+    border-color: #0D1B2A; /* Cambia el color del borde */
+}
+
+/* Negro */
+.paginador-morado .page-link {
+    color: #8774A3 ; /* Cambia el color del texto */
+}
+.paginador-morado .page-item.active .page-link {
+    color: #FFFFFF;
+    background-color: #8774A3 ; /* Cambia el color de fondo del ítem activo */
+    border-color: #8774A3 ; /* Cambia el color del borde */
+}

@@ -1,0 +1,36 @@
+.modal {
+    padding-bottom: 70px;
+    margin-top: 70px;
+    backdrop-filter: blur(3px);
+    border-color: transparent !important;
+}
+
+.modal-azul {
+    font-weight: bold;
+    color: #3484D9;
+}
+.modal-verde {
+    font-weight: bold;
+    color: #2AC5B3;
+}
+.modal-naranjo {
+    font-weight: bold;
+    color: #FFA84C ;
+}
+.modal-rojo {
+    font-weight: bold;
+    color: #FF5E57;
+}
+.modal-negro {
+    font-weight: bold;
+    color: #0D1B2A;
+}
+.modal-morado {
+    font-weight: bold;
+    color: #8774A3;
+}
+
+.modal-naranjotest {
+    font-weight: bold;
+    color: #8774A3;
+}

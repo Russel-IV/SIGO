@@ -1,0 +1,53 @@
+/* Label */
+.rbc-toolbar-label {
+    font-size: large;
+    text-transform: capitalize;
+    font-style: italic;
+}
+
+/* Header */
+.rbc-header {
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+/* Hoy */
+.rbc-today {
+    background-color: rgba(135, 116, 163, 0.33);
+}
+
+/* Toolbar */
+.rbc-toolbar button,
+.rbc-toolbar button:disabled {
+    margin-inline: 10px;
+    border: transparent;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: bold;
+    color: #8774A3;
+    box-shadow: 0 4px 12px rgba(135, 116, 163, 0.4) !important; /* Sombra exterior */
+    background-color: transparent; /* Asegúrate de que el fondo sea transparente */
+}
+
+/* Estilos para el botón seleccionado y estados */
+.rbc-toolbar button.selected-content,
+.rbc-toolbar button.active,
+.rbc-toolbar button:focus,
+.rbc-toolbar button:hover {
+    background-color: #8774A3 !important; /* Color morado cuando está seleccionado */
+    color: white !important; /* Texto blanco */
+    box-shadow: 0 4px 12px rgba(135, 116, 163, 0.4); /* Mantiene la sombra exterior en estado activo */
+}
+
+/* Colores */
+.rbc-toolbar .btn-textual.icon-color-morado {
+    color: #8774A3;
+}
+
+/* Eventos */
+.rbc-event {
+    color: white;
+    border-radius: 8px;
+    font-size: small;
+}

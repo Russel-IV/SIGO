@@ -1,0 +1,120 @@
+/* Colores */
+:root {
+  --tamizaje-color: #8774A3;
+  --diagnostico-color: #8774A3;
+  --tratamiento-color: #8774A3;
+  --seguimiento-color: #8774A3;
+  --ticket-color: #FFA84C;
+  --solicitud-color: #FF5E57;
+  --diagnosticos-color: #2AC5B3;
+  --defuncion-color: #FF5E57;
+  --ingreso-color: #3484D9;
+}
+
+/* Tamaño/alineación */
+.compact-timeline .vertical-timeline-element {
+  padding: 0px;
+}
+.compact-timeline .vertical-timeline-element-content {
+  width: 55%;
+  height: 10%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+}
+
+/* Íconos */
+.timeline-icon {
+  font-size: 0.8rem;
+}
+
+
+/* Fases */
+.tamizaje .vertical-timeline-element-content {
+  background: var(--tamizaje-color);
+  color: #fff;
+}
+.diagnostico .vertical-timeline-element-content {
+  background: var(--diagnostico-color);
+  color: #fff;
+}
+.tratamiento .vertical-timeline-element-content {
+  background: var(--tratamiento-color);
+  color: #fff;
+}
+.seguimiento .vertical-timeline-element-content {
+  background: var(--seguimiento-color);
+  color: #fff;
+}
+
+/* Hitos */
+.ingreso .vertical-timeline-element-content {
+  background: var(--ingreso-color);
+  color: #fff;
+}
+.ticket .vertical-timeline-element-content {
+  background: var(--ticket-color);
+  color: #fff;
+}
+.solicitud .vertical-timeline-element-content {
+  background: var(--solicitud-color);
+  color: #fff;
+}
+.diagnosticos .vertical-timeline-element-content {
+  background: var(--diagnosticos-color);
+  color: #fff;
+}
+.defuncion .vertical-timeline-element-content {
+  background: var(--defuncion-color);
+  color: #fff;
+}
+
+/* hover anim*/
+.timeline-element.active .vertical-timeline-element-content {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.timeline-element.active:hover .vertical-timeline-element-content {
+  transform: scale(1.03);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* animacion icono */
+.timeline-element.active .vertical-timeline-element-icon {
+  /*width: 24px;*/
+  /*height: 24px;*/
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.timeline-element.active:hover .vertical-timeline-element-icon {
+  transform: scale(1.1);
+}
+/* fase disabled */
+.inactive .vertical-timeline-element-content {
+  background: #f0f0f0;
+  color: #bbb;
+  opacity: 0.4;
+}
+
+.inactive .vertical-timeline-element-icon  {
+  opacity: 0.6 !important;
+}
+
+/* Eliminación de bordes y sombras en los íconos */
+.vertical-timeline-element-icon {
+  border: none; /* Asegúrate de que no haya bordes */
+  box-shadow: none; /* Elimina cualquier sombra */
+  background: transparent; /* Asegúrate de que el fondo sea transparente si es necesario */
+}
+
+/* También puedes ajustar el ícono en el estado activo y hover */
+.timeline-element.active .vertical-timeline-element-icon {
+  transition: transform 0.25s ease, background-color 0.25s ease;
+  border: none; /* Asegúrate de que no haya bordes en estado activo */
+  box-shadow: none; /* Elimina cualquier sombra */
+}
+
+.timeline-element.active:hover .vertical-timeline-element-icon {
+  transform: scale(1.1);
+  border: none; /* Mantén los bordes en ninguno */
+  box-shadow: none; /* Mantén las sombras en ninguna */
+}
